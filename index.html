@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+    <h1>CareerTrack</h1>
+    <p>Smart Job Application Tracker</p>
+</header>
+
+<main class="dashboard">
+
+    <section class="welcome">
+        <h2>Job Applications Dashboard</h2>
+        <p>Track and manage your job applications in one place.</p>
+    </section>
+
+    <section class="application-form" id="applicationForm">
+    <h2>Add New Application</h2>
+
+    <form id="jobForm">
+
+        <label for="company">Company</label>
+        <input type="text" id="company" placeholder="Company name" required>
+
+        <label for="jobTitle">Job Title</label>
+        <input type="text" id="jobTitle" placeholder="Job title" required>
+
+        <label for="status">Status</label>
+        <select id="status" required>
+            <option value="">Select status</option>
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Offer">Offer</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+
+        <label for="appliedDate">Applied Date</label>
+        <input type="date" id="appliedDate" required>
+
+        <label for="jobLink">Job Link</label>
+        <input type="url" id="jobLink" placeholder="https://example.com">
+
+        <label for="notes">Notes</label>
+        <textarea id="notes" placeholder="Add notes..."></textarea>
+
+        <button type="submit">Save Application</button>
+<button type="button" id="cancelApplicationBtn">Cancel</button>
+
+    </form>
+</section>
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h3>Total Applications</h3>
+            <p id="totalApplications">0</p>
+            
+        </div>
+
+        <div class="stat-card">
+            <h3>Interviews</h3>
+            <p id="interviews">0</p>
+            
+        </div>
+
+        <div class="stat-card">
+            <h3>Offers</h3>
+             <p id="offers">0</p>
+
+            
+        </div>
+
+        <div class="stat-card">
+            <h3>Rejected</h3>
+             <p id="rejected">0</p>
+            
+        </div>
+
+    </section>
+
+    <section class="applications">
+        <div class="section-header">
+            <h2>My Applications</h2>
+            <button id="addApplicationBtn">+ Add Application</button>
+        </div>
+
+
+<div class="search-box">
+    <input
+        type="text"
+        id="applicationSearch"
+        placeholder="Search by company or job title..."
+    >
+
+    <select id="statusFilter">
+        <option value="all">All Statuses</option>
+        <option value="Apply">Apply</option>
+        <option value="Interview">Interview</option>
+        <option value="Offer">Offer</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+</div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Company</th>
+                    <th>Job Title</th>
+                    <th>Status</th>
+                    <th>Applied Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+<tbody id="applicationsTableBody">
+</tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="script.js"></script>>
+</body>
+</html>
